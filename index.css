@@ -195,13 +195,13 @@ body::before {
 }
 
 .sample-docs .hard.cover-page {
-  background-image: url(public/pics/Elegant\ Pink\ Bakery\ Menu\ Cover.webp);
+  background-image: url(public/pics/coverPage.webp);
   background-position: center;
   background-size: cover;
 }
 
 .sample-docs .hard.end-page {
-  background-image: url(public/pics/Oven\ Tales\ Celebration\ Cake\ Poster\ end\ cover.webp);
+  background-image: url(public/pics/endPage.webp);
   background-position: center;
   background-size: cover;
 }
