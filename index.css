@@ -231,6 +231,11 @@ body::before {
   background-position: center;
   background-size: cover;
 }
+.sample-docs .hard.page-7 {
+  background-image: url(public/pics/6.webp);
+  background-position: center;
+  background-size: cover;
+}
 
 .cover-kicker,
 .end-kicker {
